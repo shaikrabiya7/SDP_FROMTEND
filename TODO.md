@@ -1,0 +1,4 @@
+- [ ] Remove sentOTP state from VerifyOTP.jsx
+- [ ] Remove useEffect that generates demo OTP
+- [ ] Set message to static "OTP sent to your registered mobile."
+- [ ] Modify handleVerify to always verify successfully
